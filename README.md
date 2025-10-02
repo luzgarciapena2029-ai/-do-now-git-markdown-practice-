@@ -1,1 +1,2 @@
 # -do-now-git-markdown-practice-
+Mi memoria en "Mesa" fue el paseo "bonding trip" porque fue divertido y conoci nuevo lugares y jugamos en equipo y habian juegos de agua,volleyboll, ect la comida estaba muy buena y habia helado y fue divertido esta con mi amigos 
